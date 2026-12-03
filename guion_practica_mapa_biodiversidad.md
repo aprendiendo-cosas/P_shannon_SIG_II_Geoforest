@@ -130,7 +130,7 @@ Un ejemplo sencillo permite ver cómo funciona. Calculemos la diversidad del col
 
 
 
-## 3. Proyectar la teoría al espacio (y un poco al tiempo): Generación de un mapa continuo de diversidad biológica
+## 3. Proyectar la teoría al espacio (y un poco al tiempo): Generación de un mapa de diversidad biológica
 
 Hasta aquí hemos descrito el concepto de diversidad y hemos esbozado cómo se calcula. El paso siguiente es convertir ese cálculo en un mapa. Conviene empezar por cómo se llega a algo así, porque no se llega de una vez.
 
