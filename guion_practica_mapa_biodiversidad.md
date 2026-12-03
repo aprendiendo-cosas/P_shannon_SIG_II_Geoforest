@@ -46,7 +46,7 @@ La dimensión espacial consiste en partir de un concepto teórico y abstracto, c
 
 La dimensión de los patrones consiste en interpretar esa distribución espacial. Los humanos somos muy buenos identificando patrones espaciales: distinguimos sin pensarlo el negro de una camiseta del negro de un ratón que está sobre la mesa. Esa misma habilidad nos juega a veces malas pasadas, como muestran muchas ilusiones ópticas. Ver un patrón no es lo mismo que explicarlo. Una cosa es observar en un mapa que en el sur de España hay más desempleo que en el norte, y otra muy distinta inferir a qué se debe. Hay métodos para hacerlo, y aplicarlos mal puede llevar a errores graves, algunos rozando lo inmoral, **como concluir que donde hay más desempleo es porque la gente es más vaga**.
 
-La dimensión de la escala añade una complicación. La diversidad biológica es una variable caprichosa: su significado cambia según la escala espacial a la que se observe, como ocurre con muchas variables ambientales. Esto nos lleva a un problema geográfico complejo, el llamado problema de la unidad de área modificable (MAUP, por sus siglas en inglés). Para abordarlo repetiremos el proceso de cálculo con una escala espacial diferente y compararemos los resultados.
+La dimensión de la escala añade una complicación. La diversidad biológica es una variable caprichosa: su significado cambia según la escala espacial a la que se observe, como ocurre con muchas variables ambientales. Esto nos lleva a un problema geográfico complejo, el llamado problema de la unidad de área modificable (MAUP, por sus siglas en inglés). Se refiere a cómo hay algunas variables cuyo significado varía al hacerlo la escala a la que las calculamos. Para abordarlo repetiremos el proceso de cálculo con una escala espacial diferente y compararemos los resultados.
 
 En cuanto a la dimensión instrumental, trabajaremos con R, pero R no será el núcleo de la sesión. El script que se usa es sencillo y se entiende con facilidad. Manejar R es fundamental, pero no es el objetivo de esta sesión. Sí dedicaremos un tiempo a usar la IA generativa como herramienta para aprender.
 
@@ -380,7 +380,7 @@ st_write(grid_250m_sf, "Shannon_250_sierra_nevada.shp", append=FALSE)
 
 ## 4. Del mapa al patrón espacial y a sus causas
 
-Un mapa de diversidad sirve de poco si nos limitamos a mirarlo. Para sacarle partido hay que ir un paso más allá y hacer dos cosas. La primera es reconocer los patrones espaciales, es decir, las regularidades en la forma en que la diversidad cambia de un lugar a otro: gradientes, manchas, discontinuidades o zonas que se parecen entre sí. La segunda es formular hipótesis sobre las causas de esos patrones. Para eso usaremos lo que vimos en la sección 2 sobre los factores que controlan la diversidad: el clima, el relieve, la estabilidad del ambiente a lo largo del tiempo, el estado sucesional de las comunidades o la acción humana. Haremos este ejercicio a tres escalas cada vez mayores. Empezaremos por una montaña, Sierra Nevada (4.1). Seguiremos con una región, Andalucía, y con un caso concreto en su sureste (4.2). Terminaremos con un gradiente que va desde Alaska hasta casi el ecuador (4.3). En cada caso nos preguntaremos qué patrón vemos, a qué puede deberse y cómo cambiaría si cambiaran las fuerzas que lo producen. Así veremos que algunos patrones se repiten a escalas muy distintas, aunque los procesos que los explican no siempre sean los mismos.
+Un mapa de diversidad sirve de poco si nos limitamos a mirarlo. Para sacarle partido hay que ir un paso más allá y hacer dos cosas. La primera es reconocer los patrones espaciales, es decir, las regularidades en la forma en que la diversidad cambia de un lugar a otro: gradientes, manchas, discontinuidades o zonas que se parecen entre sí. La segunda es formular hipótesis sobre las causas de esos patrones. Para eso usaremos lo que vimos en la sección 2 sobre los factores que controlan la diversidad: el clima, el relieve, la estabilidad del ambiente a lo largo del tiempo, el estado sucesional de las comunidades o la acción humana. Haremos este ejercicio a tres escalas cada vez mayores. Empezaremos por una montaña, Sierra Nevada. Seguiremos con una región, Andalucía, y con un caso concreto en su sureste. Terminaremos con un gradiente que va desde Alaska hasta casi el ecuador. En cada caso nos preguntaremos qué patrón vemos, a qué puede deberse y cómo cambiaría si cambiaran las fuerzas que lo producen. Así veremos que algunos patrones se repiten a escalas muy distintas, aunque los procesos que los explican no siempre sean los mismos.
 
 
 
@@ -423,6 +423,8 @@ El mapa suavizado permite matizar el patrón altitudinal. Es cierto que la diver
 > **Recuadro. El filtro de paso bajo.**
 >
 > El segundo mapa está suavizado con un filtro. Cuando una imagen se ve muy pixelada, porque las cuadrículas son grandes, puede aplicarse este tipo de operación espacial. En rigor, nuestro mapa no es un ráster, sino una malla vectorial, pero como es una cuadrícula regular podemos tratarlo como si lo fuera. Imaginemos una cuadrícula con valores numéricos dispares (3, 9, 8, 1, 3, 10, 9, 1, 7, 8, 6, 2…). En una situación así, al cerebro le cuesta identificar patrones, tanto si ve números como si ve colores. Un **filtro de paso bajo** consiste en pasar sobre la imagen una ventana móvil de, como mínimo, 3 × 3 píxeles y asignar al píxel central un valor calculado a partir de los de la ventana, por ejemplo su promedio. Después, la ventana se desplaza un píxel a la derecha y se repite la operación con el nuevo píxel central, siempre a partir de los valores de la imagen original. El resultado es un suavizado visual. Hay que tener mucho cuidado si se quiere trabajar cuantitativamente con los datos suavizados, porque el filtro modifica los datos. Pero visualmente ayuda a identificar patrones.
+>
+> El filtro es una operación de vecindad: calcula el valor de cada celda a partir de las que la rodean. Lo que obtenemos depende de qué hagamos con ellas. Si las promediamos, suavizamos el mapa. Si las comparamos, medimos cuánto cambia la variable de un lugar a otro. Eso exige al menos dos lugares, como la pendiente exige al menos dos alturas.
 
 
 
@@ -452,7 +454,7 @@ El proceso seguido muestra la potencia del razonamiento construido. Hemos partid
 
 
 
-### 4.3 Identificación de patrones espaciales de la diversidad en Andalucía
+### 4.4 Identificación de patrones espaciales de la diversidad en Andalucía
 
 
 También podemos generar un mapa parecido de toda Andalucía. Al utilizar millones de puntos de GBIF, se tardan varias horas en ejecutar el script anterior. Así que no lo haremos en clase. [Aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/heads/main/geoinfo/biodiv_250_andalucia.zip) puedes descargar un mapa del índice de Shannon de todas las cuadrículas de 250m de Andalucía. Dicho mapa tiene el siguiente aspecto:
@@ -471,7 +473,7 @@ Si hacemos un poco de zoom en el sureste de Andalucía, observamos algo así:
 
 
 
-### 4.4 Identificación de patrones espaciales de diversidad a escala global
+### 4.5 Identificación de patrones espaciales de diversidad a escala global
 
 ¿Podemos ver patrones de diversidad a escala mayor que la analizada anteriormente?
 
@@ -483,29 +485,32 @@ En [esta](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/re
 
 
 
+Humboldt y otros ya dedujeron que lo que pasa en una montaña l subir se parece a lo que ocurre cuando nos desplazamos desde el ecuador a los polos
+
++ Además del patrón espacial que hemos visto, detengámonos un poco en cómo hemos calculado estos valores. Los recuadros que veis contienen un único valor de diversidad. Este valor se obtiene promediando la diversidad de todas las cuadrículas de 250m2 que hay en esa zona. Pero, ¿Qué pasaría si consideráramos ese área grande como una cuadrícula?
+
+  
+
 ## 5. Relación entre la diversidad y la escala espacial
 
-Hasta aquí hemos trabajado con un concepto idealizado de comunidad que tiene 250 m de lado. Sin embargo, en la introducción hemos explicado claramente que la delimitación de la comunidad tiene una fuerte componente arbitraria. ¿qué pasaría si calculáramos el índice de Shannon en Andalucía usando un tamaño de cuadrícula creciente?. Es decir, ¿en qué se parece el mapa de Shannon de 250 m a otro generado, por ejemplo, con una cuadrícula de 1000 m de lado?
+### 5.1 Comparando la diversidad a 250 m con la diversidad de los espacios protegidos de Andalucía
 
-Las siguientes tres imágenes muestran el resultado de este experimento con tamaños de malla de 500, 1000 y 10000 m respectivamente.
++ Ponemos un ejemplo de esto. Varias cuadrículas pequeñas con su valor de diversidad y con dibujos mostrando el número de individuos de cada especie que hay en ellos. O igual se puede hacer con la riqueza que a efectos prácticos es igual. Calculamos el valor promedio de especies (o de diversidad) y luego calculamos la riqueza de toda la zona. ¿no es lo mismo?
++ Veamos lo anterior en un caso real, calculando la diversidad. Calcular la diversidad de los espacios protegidos de Andalucía y comparar los resultados con los de la malla de 250m
 
 
 
-![Shannon_andalucia_500](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/shannon_andalucia_500.png)
 
-![Shannon_andalucia_1000](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/shannon_andalucia_1000.png)
 
-![Shannon_andalucia_10000](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/shannon_andalucia_10000.png)
-
-¿En qué se diferencian estas imágenes? ¿Han cambiado los patrones espaciales? ¿Qué quiere decir esto?
-
-Ahora daremos un nuevo paso en este proceso de cambiar la escala de cálculo del índice de Shannon. Calculemos ahora el mismo índice considerando que los espacios naturales protegidos de Andalucía son comunidades. Es decir, calculemos el índice de Shannon de los espacios protegidos. La siguiente imagen muestra el resultado de esto:
+![Shannon_250_andalucia](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/shannon_andalucia_250.png)
 
 ![Shannon_natura](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/shannon_natura.png)
 
-Comparemos este mapa con el primero que hemos hecho: el mapa del índice de Shannon a 250m:
 
-![Shannon_250_andalucia](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/shannon_andalucia_250.png)
+
+¿En qué se diferencian estas imágenes? ¿Han cambiado los patrones espaciales? ¿Qué quiere decir esto?
+
+
 
 ¿Qué diferencias observamos entre ambos mapas?
 
@@ -520,7 +525,7 @@ Observamos cómo los espacios protegidos que tienen valores altos de diversidad 
 
 
 
-
+### 5.2 La diversidad es una variable cuyo significado cambia con la escala
 
 
 Quizás esta presentación nos ayude a entender un poco esto:
@@ -529,21 +534,29 @@ Quizás esta presentación nos ayude a entender un poco esto:
 
 <iframe src="https://prezi.com/p/embed/hlzq3rFR88R4Vs84CVly/" id="iframe_container" frameborder="0" webkitallowfullscreen="" mozallowfullscreen="" allowfullscreen="" allow="autoplay; fullscreen" height="415" width="738"></iframe>
 
++ Explicitar la diversidad gamma. Es diferente. Depende sobre todo de la heterogeneidad espacial 
++ Distinguirla de la diversidad alfa.
++ Las diferencias que observamos entre la alfa y la gamma nos hacen pensar que dentro del territorio hay otro fenómeno que no hemos estudiado. ...
 
 
 
 
 
 
+## 6. Explicando cómo cambia la diversidad local en el territorio
++ Definición de diversidad beta
++ Relación con las otras dos
+
+### 6.1 Cómo generar un mapa de diversidad beta
++ Retomamos la idea de las ventanas móviles. 
 
 
-## 6. Cómo generar un mapa de diversidad del tipo que nos falta...
+## 7. Generalización de lo que hemos observado con la diversidad
++ Tipos de variables espaciales. aditivas y no aditivas.
++ Tengo dudas de si hablar de interpolación
++ Pregunta: ¿hay otras variables que tengan comportamientos parecidos?
 
-
-
-
-
-
+## 8. Los problemas del conjunto de datos de GBIF
 
 
 ****
