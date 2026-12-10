@@ -16,6 +16,10 @@
   
   - No es cómodo tener alumnos en presencial y en remoto.
   
+  - en la sesión 2 asisten solo dos estudiantes presencialmente. el resto, o algunos del resto, por video.
+  
+  - Uso una infografía hecha con claude y el nivel de comprensinos estudiantes es muy alto. Algunos se adelantan y otros hacen preguntas clave para continuar. Muy buenas impresiones.
+  
     
   
 * **Tareas / Ideas para el siguiente curso:**

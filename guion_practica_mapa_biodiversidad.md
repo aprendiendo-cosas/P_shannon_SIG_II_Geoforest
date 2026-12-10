@@ -5,7 +5,7 @@
 > + **_Versión_**: 2026-2027 
 > + **_Asignatura_** : SIG II (Máster GEOFOREST). 
 > + **_Autor_**: Curro Bonet-García (fjbonet@uco.es)
-> + **_Duración_**: 6 horas.
+> + **_Duración_**: 7 horas.
 
 ##### ![portada](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/main/imagenes/portada.jpg)
 
@@ -544,6 +544,12 @@ Quizás esta presentación nos ayude a entender un poco esto:
 
 
 ## 6. Explicando cómo cambia la diversidad local en el territorio
++ vemos el final del panel 4 de la infografía
++ aunque todas las celdas tienen valores de diversidad local parecida, observamos que la diversidad a escala de paisaje cambia entre las dos subregiones. ¿qué está pasando dentro?
++ en la izquierda hay menos especies y por tanto la diversidad rgional es mas baja. 
++ en la derecha ocurre lo contrario. aunque en cada celda la diversidad sea parecida, las hay más especies y más diversidad a escala regional
++ Lo que explica esto internamente es el reemplazo de especies
++ las esepecies se van reemplazando. en la parte de la izquierda hay menos especies y por tanto la diversidad regional es más baja. Hay menos ree
 + Definición de diversidad beta
 + Relación con las otras dos
 
