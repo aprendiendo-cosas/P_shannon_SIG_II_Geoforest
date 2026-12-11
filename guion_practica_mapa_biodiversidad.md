@@ -647,6 +647,14 @@ Recapitulemos con el territorio imaginario. En la subregión izquierda había po
 
 La diversidad beta también es mucho mayor en la subregión derecha. Y tiene sentido: con diversidades alfa parecidas, la gamma es mayor donde hay más reemplazo de especies. Una gamma alta no exige siempre una beta alta, porque también puede deberse a una alfa muy alta, pero en este ejemplo las alfas de las dos subregiones son parecidas y la diferencia la marca la beta. En la subregión derecha la diversidad gamma es alta porque hay muchos reemplazos de especies, es decir, muchos tipos de ecosistemas distintos. Esto permite mirar con otros ojos la comparación entre Sierra Nevada y Sierra Morena. La diversidad gamma de Sierra Nevada es muy alta porque el reemplazo de especies es muy alto, porque su diversidad beta es muy alta. La de Sierra Morena es baja porque apenas hay reemplazo de especies, como en la subregión izquierda del territorio imaginario.
 
+La siguiente presentación dinámica muestra el hilo argumental que seguimos para explicar la diversidad alfa, beta y gamma. 
+
+
+
+<iframe src="https://aprendiendo-cosas.github.io/P_shannon_SIG_II_Geoforest/presentacion/infografia_animada.html" style="width:100%; aspect-ratio:16/9; border:0;" allowfullscreen></iframe>
+
+
+
 
 
 ## 7. Generalización de lo que hemos observado con la diversidad
