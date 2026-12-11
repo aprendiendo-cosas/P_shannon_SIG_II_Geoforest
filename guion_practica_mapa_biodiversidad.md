@@ -159,7 +159,7 @@ Aunque la IA critica nuestra aproximación, acordamos probar con nuestro plantea
 - La zona en la que trabajaremos tiene muchos puntos de presencia de especies. Esto elimina o reduce, en teoría, el sesgo de muestreo. Casi todo el territorio está muy muestreado.
 - La georreferenciación de los puntos de presencia es relativamente buena por la msima razón anterior: hay mucha experiencia muestreando este territorio.
 
-Acordamos con la IA (gemini en este caso) compartir con ella los resultados obtenidos para contrastar si nuestra decisión es adecuada o no. [Aquí](https://share.gemini.google/ym940Wq1H17p) está disponible la conversación que mantuve con la IA sobre esto. Si la lees, verás cómo sugiere posibles errores y sesgos de nuestros resultados. Sería interesante analizar estas sugerencias. 
+Acordamos con la IA (gemini en este caso) compartir con ella los resultados obtenidos para contrastar si nuestra decisión es adecuada o no. [Aquí](https://share.gemini.google/ym940Wq1H17p) está disponible la conversación que mantuve con la IA sobre esto. Si la lees, verás cómo sugiere posibles errores y sesgos de nuestros resultados. Sería interesante analizar estas sugerencias. Volveremos a esto en la última sección del guión.
 
 
 
@@ -653,6 +653,8 @@ La siguiente presentación dinámica muestra el hilo argumental que seguimos par
 
 <iframe src="https://aprendiendo-cosas.github.io/P_shannon_SIG_II_Geoforest/presentacion/infografia_animada.html" style="width:100%; aspect-ratio:16/9; border:0;" allowfullscreen></iframe>
 
+[Abrir la infografía a pantalla completa](https://aprendiendo-cosas.github.io/P_shannon_SIG_II_Geoforest/presentacion/infografia_animada.html)
+
 
 
 
@@ -709,6 +711,64 @@ La **fragmentación o heterogeneidad del paisaje**. La fragmentación indica cu�
 
 En resumen, las variables del medio físico suelen ser interpolables, con más o menos dificultad. Las variables ecológicas son muy difícilmente interpolables: en casi todas ocurre lo que hemos visto con la diversidad, son variables no aditivas cuyo significado cambia con la escala.
 
+
+
+## 8. Los problemas del conjunto de datos de GBIF
+
+Al principio de este acto docente preguntamos a una IA por la posibilidad de generar un mapa de diversidad a partir de los datos de GBIF. Tras una conversación, identificamos una serie de riesgos, sesgos o errores conceptuales. Con objeto de avanzar en los objetivos docentes de esta sesión, obviamos dichas advertencias. El mapa generado tenía un aspecto convicente. Ahora es el momento de analizar con detalle los problemas del conjunto de datos utilizado.
+
+Lo que se muestra a continuación es una lista de posibles puntos de mejora que deberían aplicarse en el conjunto de datos original. Son, de alguna manera, hilos de los que tirar para mejorar los resultados. Insisto en que los hemos ovbiado por que la "curación" de datos no es el objetivo de esta asignatura. Pero eso no le quita importancia a este trabajo.
+
+#### 8.1 Del registro al individuo: presencia no es abundancia
+
+El índice de Shannon necesita la abundancia relativa de cada especie en la comunidad. GBIF no la tiene. Lo que tiene son registros: actos de observación o de recolección. Cuando contamos cuántos registros de cada especie hay en una celda y lo tratamos como número de individuos, estamos midiendo otra cosa. Estamos midiendo cuánta atención humana ha recibido cada especie en esa celda.
+
+Esa atención no es proporcional a la abundancia. Una especie llamativa, fácil de identificar o de interés para un proyecto concreto acumula registros. Una especie común pero discreta, o difícil de determinar, apenas aparece. En nuestros datos, el género *Pinus* aporta unos 106.000 registros, el 15 % del total. Eso no significa que el 15 % de los organismos de Sierra Nevada sean pinos. Significa que un proyecto de cartografía de flora registró pinos con mucha intensidad.
+
+Aplicar la fórmula de Shannon al número de registros es un error metodológico, porque mide la popularidad de una especie entre los observadores. Nosotros lo aceptamos como simplificación. La pregunta ahora es preguntarse qué se puede calcular legítimamente con datos de presencia. ¿hay métricas de diversidad que usen solo presencias?
+
+#### 8.2 La importancia del esfuerzo de muestreo
+
+Es el sesgo más conocido y el más difícil de evitar. Los registros se concentran donde es fácil llegar (carreteras, pistas, senderos, refugios), donde hay instituciones que muestrean (estaciones biológicas, parcelas de seguimiento, espacios protegidos) y donde vive o pasea más gente. Los lugares remotos o sin interés aparente quedan poco muestreados.
+
+El índice de Shannon calculado con conteos es muy sensible al tamaño de la muestra. Con un solo registro, H vale 0. Con dos registros de especies distintas, vale 1. Cuantos más registros, más especies aparecen y más sube H, aunque la comunidad real sea la misma. En nuestros datos, la correlación de rangos entre H y el número de registros de cada celda es de 0,75. Las celdas con un solo registro tienen H = 0. Las que tienen entre 2 y 5 registros tienen un H medio de 1,1 bits. Las que tienen más de 1000 llegan a 5 bits de media.
+
+El supuesto de que Sierra Nevada está muy bien muestreada es cierto en conjunto (unos 730.000 registros), pero no celda a celda. La mediana es de 7 registros por celda de 250 m, y el 42 % de las celdas tiene 5 o menos. Muchos datos en total no implican muchos datos en cada unidad de análisis.
+
+De hecho, nuestro mapa patrones podría deberse a este sesgo: trazos lineales de diversidad alta a lo largo de las carreteras de acceso, celdas con H = 0 en las cumbres y un cambio brusco que coincide con el límite del espacio natural. Recuerda que H = 0 en una celda de 6,25 ha implicaría una comunidad de una sola especie, algo ecológicamente imposible. Ese valor delata falta de datos, no falta de diversidad.
+
+En este caso podemos preguntarnos si tendría sentido definir un umbral mínimo de registros por celda para poder ser tenidos en cuenta.
+
+#### 8.4 Fuentes heterogéneas
+GBIF es una federación de miles de conjuntos de datos, cada uno con su propio objetivo, protocolo, grupo taxonómico y época. Al descargarlo todo y calcular un índice, mezclamos un atlas de flora, una red de anillamiento de aves, observaciones de ciencia ciudadana y pliegos de herbario como si fueran el mismo tipo de dato.
+
+En nuestro caso, un solo conjunto de datos (REDIAM-FLORA) aporta el 62 % de los registros. En unas 13.500 de las 18.900 celdas con al menos 10 registros, un único conjunto de datos aporta el 90 % o más. El valor de H de esas celdas refleja sobre todo qué proyecto pasó por allí y qué registraba. La comunidad que existe en la celda queda en segundo plano.
+
+Quizás tendría sentido agrupar los registros por origen en GBIF campos como  `datasetKey` e `institutionCode`. ¿Cómo quedaría el mapa si usamos solo el conjunto de datos dominante?
+
+#### 8.5 Sesgo taxonómico
+Los datos de biodiversidad están muy sesgados hacia unos pocos grupos: plantas vasculares, aves, mariposas, mamíferos. Los hongos, los invertebrados del suelo, los líquenes o los microorganismos apenas aparecen, aunque sean la mayor parte de la diversidad real. En nuestros datos, el 78 % de los registros son plantas y el 16 % son aves.
+
+Cuando calculamos «la diversidad» de una celda con todos los taxones juntos, el resultado depende de qué grupos se han muestreado allí. Una celda con un inventario de flora y otra con una estación de anillamiento no son comparables, aunque obtengan el mismo H. Este sesgo enlaza con la objeción de la escala que veremos en el punto 7: cada grupo percibe el espacio de forma distinta.
+
+A esto se suman problemas de nomenclatura. El campo `scientificName` incluye el autor y distingue subespecies y variedades. Por eso hay unos 8600 nombres distintos para unas 5.700 especies. Además, unos 18.000 registros solo llegan a género o a un nivel superior. Contarlos como especies distintas infla la riqueza. Y los errores de identificación existen, sobre todo en grupos difíciles y en la ciencia ciudadana sin revisión.
+
+En este caso podemos preguntarnos, ¿y si generamos un mapa de diversidad para los grupos taxonómicos mejor representados en el conjunto de datos?
+
+#### 8.6 Georreferenciación
+Cada registro de GBIF tiene unas coordenadas, pero esas coordenadas tienen precisiones muy distintas. Algunas proceden de un GPS. Otras se asignaron después, a partir de una descripción textual del tipo «Granada» o «Sierra Nevada». Otras son el centro de una cuadrícula de atlas de 1 o 10 km. Otras se han desplazado a propósito para proteger especies amenazadas. Cuando proyectamos todo eso sobre una malla de 250 m, muchos puntos caen en una celda que no les corresponde.
+
+En nuestros datos:
+
+- El 19 % de los registros no indica la incertidumbre de sus coordenadas y el 7 % tiene una incertidumbre de más de 1 km.
+- Unos 100 000 registros tienen coordenadas con solo uno o dos decimales, es decir, una precisión de entre 1 y 11 km.
+- Las 10 coordenadas más repetidas acumulan unos 53 000 registros. La primera es el centro de la ciudad de Granada, con más de 13 000 registros de anillamiento de aves.
+- Además, el campo de incertidumbre no siempre es fiable. El conjunto de datos dominante declara una incertidumbre de 1 m para todos sus registros, algo muy poco creíble.
+
+Para abordar esto podríamos filtrar por el campo `coordinateUncertaintyInMeters`, que muestra la calidad de la georreferenciación de cada punto.
+
+#### 8.7 El tiempo
+Los registros de fecha de GBIF no son precisos. Nuestro conjunto de datos mezcla registros desde antes de 1950 hasta 2020. El 71% de los mismos no tiene año. Calcular un índice de diversidad no teniendo en cuenta el tiempo supone negar la posibilidad de que las comunidades hayan cambiado su diversidad con el tiempo. Para abordar esto podríamos filtrar por una ventana temporal acotada. En nuestro caso eso es difícil porque la mayoría de los puntos no tienen fecha...
 
 
 
