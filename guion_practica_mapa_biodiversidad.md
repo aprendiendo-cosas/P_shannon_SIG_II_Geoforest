@@ -48,7 +48,7 @@ La dimensión de los patrones consiste en interpretar esa distribución espacial
 
 La dimensión de la escala añade una complicación. La diversidad biológica es una variable caprichosa: su significado cambia según la escala espacial a la que se observe, como ocurre con muchas variables ambientales. Esto nos lleva a un problema geográfico complejo, el llamado problema de la unidad de área modificable (MAUP, por sus siglas en inglés). Se refiere a cómo hay algunas variables cuyo significado varía al hacerlo la escala a la que las calculamos. Para abordarlo repetiremos el proceso de cálculo con una escala espacial diferente y compararemos los resultados.
 
-En cuanto a la dimensión instrumental, trabajaremos con R, pero R no será el núcleo de la sesión. El script que se usa es sencillo y se entiende con facilidad. Manejar R es fundamental, pero no es el objetivo de esta sesión. Sí dedicaremos un tiempo a usar la IA generativa como herramienta para aprender.
+En cuanto a la dimensión instrumental, trabajaremos con R, pero R no será el núcleo de la sesión. El script que se usa es sencillo y se entiende con facilidad. Manejar R es fundamental, pero no es el objetivo de esta sesión. 
 
 
 
@@ -62,7 +62,7 @@ Usaremos la siguiente presentación para explicar estos conceptos y para generar
 
 <iframe src="https://prezi.com/p/embed/eqpamiFSqaEAshSvUFAg/" id="iframe_container" frameborder="0" webkitallowfullscreen="" mozallowfullscreen="" allowfullscreen="" allow="autoplay; fullscreen" height="415" width="560"></iframe>
 
-Esta presentación se puede descargar [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/heads/main/presentacion/0_introduccion_diversidad.exe.zip) para Windows, [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/heads/main/presentacion/0_introduccion_diversidad.zip) para Mac y [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/heads/main/presentacion/10_introduccion_diversidad.exe.pdf) en formato pdf. 
+Esta presentación se puede descargar [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/heads/main/presentacion/0_introduccion_diversidad.exe.zip) para Windows, [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/heads/main/presentacion/0_introduccion_diversidad.zip) para Mac y [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/heads/main/presentacion/0_introduccion_diversidad.exe.pdf) en formato pdf. 
 
 Una **comunidad ecológica** es el conjunto de poblaciones de distintas especies que coexisten en un espacio y un tiempo determinados e interactúan entre sí. Es una definición sencilla y muy conocida. Pero los conceptos tan sencillos tienen lagunas, porque en ellos cabe casi todo. Además, son tan teóricos que cuesta aterrizarlos en el territorio. Para quien se ha formado en gestión forestal, por ejemplo, la idea de comunidad parece muy alejada de conceptos como la ordenación de montes o el cantón. En realidad están conectados, aunque la relación no sea evidente. Incorporar la componente espacial ayuda a verla.
 
@@ -76,17 +76,17 @@ En el trabajo profesional, y en un trabajo fin de máster, la escala de la comun
 
 Para caracterizar las comunidades usamos descriptores o atributos. Caracterizar no es lo mismo que definir. Los atributos sirven para distinguir una comunidad de otra. Un ser humano puede definirse como un organismo bípedo del orden de los primates, del género *Homo*, con el telencéfalo muy desarrollado. Pero esa definición no permite distinguir a unas personas de otras. Para eso usamos otros atributos. La altura es uno de ellos y permite separarnos en grupos grandes. El nombre es otro, y también lo son el color de los ojos, la longitud del fémur o la del pelo. Con las comunidades pasa lo mismo: inventamos atributos para caracterizarlas. Y hay tantos como científicos dedicados a estudiarlas, porque lo que hacemos en realidad es inventar cómo describir la naturaleza.
 
-Esta idea de inventar la naturaleza da título a un libro muy recomendable sobre Alexander von Humboldt (.Recomendación. Andrea Wulf, *La invención de la naturaleza*). Humboldt fue un expedicionario prusiano que viajó por América entre 1799 y 1804 para conocer el mundo y que inventó conceptos para describir lo que veía. Es uno de los primeros ecólogos y de los más relevantes.
+Esta idea de inventar la naturaleza da título a un libro muy recomendable sobre Alexander von Humboldt (Recomendación. Andrea Wulf, *La invención de la naturaleza*). Humboldt fue un expedicionario prusiano que viajó por América entre 1799 y 1804 para conocer el mundo y que inventó conceptos para describir lo que veía. Es uno de los primeros ecólogos y de los más relevantes.
 
 En el caso de las comunidades, los descriptores están bastante estandarizados. Hay distintas formas de medirlos, pero son casi siempre los mismos, porque la comunidad es un concepto nuclear de la ecología: casi ningún ecólogo niega que existan. El más evidente es la **riqueza de especies**, el número de especies que hay en la comunidad. Ahora bien, ¿es la riqueza un buen descriptor? Consideremos dos comunidades con cuatro especies cada una. Según la riqueza son iguales, pero a simple vista no lo son, porque la abundancia relativa de cada especie es distinta. Usar solo la riqueza es como distinguir a las personas solo por su altura: separa algunos grupos, pero no permite distinguir individuos. La riqueza es importante, pero le falta algo. La siguiente figura muestra esta idea.
 
-[riqueza_especies]
+![riqueza_especies](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/riqueza_especies.jpeg)
 
 Lo que le falta es la abundancia relativa. La **abundancia relativa** de una especie es el número de individuos de esa especie dividido entre el número total de individuos de todas las especies de la comunidad. El concepto que reúne la riqueza y la abundancia relativa es la **diversidad**: alude a cuántas especies tiene una comunidad o un ecosistema y a la abundancia relativa de cada una de ellas. Es uno de los conceptos más importantes de la ecología y uno de los que tiene una conexión más profunda con el funcionamiento de los sistemas ecológicos.
 
 Tres comunidades con el mismo número de especies pero distintas abundancias relativas lo ilustran bien. Las tres son iguales en riqueza, pero diferentes en diversidad. En la primera la diversidad es muy alta, porque las abundancias relativas son muy parecidas. Hacia la tercera la diversidad baja, porque las abundancias están muy polarizadas. La diversidad se ha definido de forma que es mayor cuanto mayor es el número de especies y cuanto más parecidas son sus abundancias relativas. Ver siguiente figura.
 
-[equitatividad]
+![equitatividad](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/equitatividad.jpeg)
 
 Supongamos ahora que una plaga afecta a una de las especies, la representada en rojo. ¿Cuál de las tres comunidades la resistiría mejor? La respuesta intuitiva es la más diversa, pero decir que resiste mejor porque es más diversa no explica nada: repite el concepto. La explicación es mecánica. En la comunidad dominada por la especie roja, su desaparición afecta a gran parte de la comunidad. En la comunidad más diversa, además de pesar menos la especie roja, sus individuos están más separados entre sí, así que la probabilidad de que la enfermedad pase de uno a otro es menor. Dejaremos esta idea abierta para ver si tiene rango de ley.
 
@@ -117,6 +117,8 @@ El último factor es la productividad: cuanto más productivo es un sistema, má
 > **Pregunta del aula.** ¿La resiliencia es directamente proporcional a la sucesión?
 >
 > **Respuesta.** La pregunta es más compleja de lo que parece, porque compara dos cosas de distinta naturaleza. La sucesión es un proceso y la resiliencia es un atributo o propiedad. Un paralelismo ayuda a verlo. El crecimiento de una persona desde que nace hasta la edad adulta es un proceso; a lo largo de ese proceso cambian sus atributos físicos y psicológicos, como la altura o la capacidad cognitiva. La resiliencia sería el equivalente a la altura: un atributo que puede medirse en distintos momentos del proceso. La pregunta correcta es, entonces, cómo cambia la resiliencia a lo largo de la sucesión. Y la respuesta más extendida es que tiende a hacerse más intensa, porque a medida que el ecosistema acumula especies se va trenzando una red de interrelaciones que le da más capacidad para recuperarse de las perturbaciones. Es, sin embargo, una tendencia discutida, y en este punto conviene distinguir entre resistencia y resiliencia: las comunidades de las primeras etapas de la sucesión suelen recuperarse más rápido tras una perturbación, mientras que las maduras tienden a ser más resistentes. En los humanos ocurre algo parecido: la capacidad de recuperarse mejora al hacernos mayores y, a partir de cierto momento, vuelve a disminuir.
+
+
 
 Con estos factores podemos interpretar los patrones de cambio de la diversidad que se observan en los mapas. Un primer ejemplo es un mapa de riqueza de aves paseriformes. Lo primero que se aprecia es que hay más especies en el ecuador que en el resto del territorio. El mapa no muestra abundancias, sino solo riqueza: no permite decir que en el norte haya mucha abundancia de una sola especie, sino que hay mucho territorio con pocas especies.
 
@@ -448,7 +450,7 @@ Antes de transferir el patrón conviene formular bien la ley que lo explica. La 
 
 Pensemos en el Atlas, en Marruecos. Es una montaña de altitud parecida a Sierra Nevada, algo más alta, también orientada de este a oeste, pero situada unos 500 km más al sur. ¿Cómo sería en ella la curva de la diversidad frente a la altitud? Tendría la misma forma, pero desplazada hacia altitudes mayores. A una misma altitud hay menos diversidad en el Atlas que en Sierra Nevada. Allí donde Sierra Nevada alcanza su máximo, en la franja forestal, el Atlas está todavía en un matorral árido o semiárido. Dicho de otra forma, en el Atlas la diversidad máxima aparece a más altitud. Ver siguiente figura.
 
-[otraszonas]
+![otraszonas](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/otraszonas.jpeg)
 
 Es fácil confundir esta gráfica con el perfil de la montaña. No lo es. En el eje X está la altitud y en el eje Y el índice de Shannon, de modo que la «joroba» de la curva no representa ninguna cumbre. Lo que representa es la franja de altitudes en la que las condiciones son más favorables para la vida.
 
@@ -462,7 +464,7 @@ Lo que hemos aprendido no se refiere solo a la diversidad. Hemos tomado una vari
 
 Ahora proyectaremos el patrón en el dominio del tiempo. Supongamos, como ejercicio, que el clima de Sierra Nevada se vuelve rápidamente más cálido y más seco como consecuencia de la actividad humana. ¿Cómo cambiaría la curva? Se desplazaría hacia altitudes mayores y su máximo bajaría. Se parecería, en definitiva, a la del Atlas. Desplazarse hacia el sur es, con respecto a la diversidad y a muchas otras variables, como quedarse quieto mientras el clima se hace más cálido y seco. Ver siguiente figura
 
-[cambio_clima]
+![cambio_clima](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/cambio_clima.png)
 
 A este razonamiento hay que añadir una componente más: la velocidad del cambio. Supongamos que dentro de doscientos años, por el cambio en el clima, en Sierra Nevada «quepa» menos diversidad que ahora. La diversidad que haya entonces no dependerá solo de las nuevas condiciones, sino también de lo rápido que se haya llegado a ellas. Si el cambio es muy brusco, la diversidad final será menor que si es gradual, porque el sistema biológico no tiene tiempo de adaptarse. Es la misma idea que vimos en el apartado 2 al hablar de la estabilidad: cuando las condiciones ambientales cambian rápidamente, la diversidad baja. Expresado con más abstracción, una variable describe una característica del ecosistema que depende de unas condiciones ambientales; si esas condiciones cambian, el sistema acabará en un estado determinado, pero la velocidad a la que cambian también cuenta.
 
@@ -472,7 +474,13 @@ Cambiemos ahora de escala espacial y pasemos de una montaña a una región. Anda
 
 ![Shannon_250_andalucia](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/shannon_andalucia_250.png)
 
-En este mapa se aprecia con claridad un patrón que en el de Sierra Nevada solo se insinuaba: la diversidad disminuye hacia el este. El sureste árido de Andalucía tiene una diversidad muy baja. La razón es la misma que en la montaña: las condiciones ambientales son mucho más secas. Y lo son porque llueve muy poco. Los sistemas borrascosos que traen la lluvia a la península ibérica proceden del Atlántico, del oeste. Entran por el valle del Guadalquivir, que actúa como un corredor, y descargan al chocar con las montañas que lo flanquean. Las primeras que encuentran son las sierras de Grazalema y de los Alcornocales, entre los lugares donde más llueve de España. Conforme las borrascas avanzan hacia el este, llueve menos. Además, Sierra Nevada, una mole de más de 3000 m, hace de barrera, de modo que al este de ella la precipitación es muy baja. Hay otros factores, como la geología de la zona, con paisajes de *badlands* formados sobre sedimentos marinos levantados. Pero la causa principal es la escasez de lluvia: si lloviera mucho, esos *badlands* estarían cubiertos de bosque.
+En este mapa se aprecia con claridad un patrón que en el de Sierra Nevada solo se insinuaba: la diversidad disminuye hacia el este. El sureste árido de Andalucía tiene una diversidad muy baja. La razón es la misma que en la montaña: las condiciones ambientales son mucho más secas. Y lo son porque llueve muy poco. Los sistemas borrascosos que traen la lluvia a la península ibérica proceden del Atlántico, del oeste. Entran por el valle del Guadalquivir, que actúa como un corredor, y descargan al chocar con las montañas que lo flanquean. Las primeras que encuentran son las sierras de Grazalema y de los Alcornocales, entre los lugares donde más llueve de España. Conforme las borrascas avanzan hacia el este, llueve menos. Además, Sierra Nevada, una mole de más de 3000 m, hace de barrera, de modo que al este de ella la precipitación es muy baja. Hay otros factores, como la geología de la zona, con paisajes de *badlands* formados sobre sedimentos marinos levantados. Pero la causa principal es la escasez de lluvia: si lloviera mucho, esos *badlands* estarían cubiertos de bosque. En la siguiente imagen se muestra mejor esta idea
+
+
+
+![shannon_sureste_250_label](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/shannon_sureste_250_label.png)
+
+
 
 Con una sola variable, la diversidad, y sin haber cuantificado nada, tenemos una historia bastante clara de lo que ocurre en este territorio. Podríamos, además, comprobar numéricamente si lo que vemos tiene sentido espacial, por ejemplo con un test estadístico. No lo haremos aquí, pero sería necesario en un trabajo profesional.
 
@@ -485,6 +493,8 @@ El mismo razonamiento puede aplicarse a una escala mucho mayor. Con los datos de
 ![gradiente_lat](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/gradiente_latitud.png)
 
 Este patrón nos parece obvio, y es lo mismo que ocurre en la montaña. Pero no fue obvio para la humanidad hasta hace dos o tres siglos, cuando naturalistas como Alexander von Humboldt se dedicaron a observar estas cosas. Humboldt fue uno de los primeros en poner de manifiesto que subir por una montaña, en cuanto a la diversidad de ambientes que se encuentran, se parece a desplazarse desde el ecuador hacia el norte. La analogía es parcial. Se cumple sobre todo en la temperatura y en la sucesión de pisos de vegetación, pero la estacionalidad, la duración del día, la superficie disponible y la historia evolutiva no son las mismas en una montaña que a lo largo de un gradiente latitudinal. Nuestros datos, con todas sus limitaciones, permiten constatar este patrón espacial.
+
+
 
 ## 5. Relación entre la diversidad y la escala espacial
 
@@ -532,6 +542,8 @@ Al poner los números en una tabla, el contraste es claro (ver siguiente figura)
 >
 > **Respuesta.** La hipótesis tiene sentido en términos teóricos, y en un trabajo profesional, una tesis o un TFM habría que contrastarla con un análisis estadístico de los datos brutos. Pero en este caso no parece aplicable, porque el patrón de diversidad local coincide con lo que sabemos del territorio. Sierra Morena está ocupada por bosques de encina densos, relativamente bien conservados y bastante diversos, casi continuos. Que sus cuadrículas tengan valores altos no se debe a un artificio matemático, sino a que allí hay mucha diversidad local. Del mismo modo, sabemos que el sureste es semiárido y tiene una diversidad local baja. Esto no significa que baste con el conocimiento experto: habría que descartar la hipótesis con números. Pero ese conocimiento permite orientar dónde buscar la explicación.
 
+
+
 ### 5.2 La diversidad es una variable cuyo significado cambia con la escala
 
 La explicación del misterio es que la diversidad es una variable cuyo significado cambia con la escala. Cuando aplicamos la misma ecuación a entidades de distinto tamaño, cambia lo que describimos: cambian el proceso ecológico y la estructura del sistema que medimos. Esto no ocurre con todas las variables. No pasa con la temperatura ni con la precipitación, pero sí con la diversidad. Para manejarlo necesitamos dar nombre a cada escala. Encontrar el nombre de algo es muy útil: nuestro cerebro funciona con cajones conectados entre sí, y nombrar un concepto es crear su cajón.
@@ -549,7 +561,7 @@ En Sierra Morena el estrés ambiental es parecido en todo el territorio: básica
 
 Veamos qué ocurre al calcular cada diversidad. En Sierra Morena hay muchas comunidades con una diversidad alfa alta y muy parecidas entre sí, de modo que la diversidad alfa promedio es alta. En Sierra Nevada hay miles de hectáreas de cumbres con una diversidad alfa bajísima, junto a bastantes comunidades con una diversidad alfa aceptable, y el promedio resulta más bajo que en Sierra Morena. Al calcular la diversidad a escala de región, en Sierra Morena se suman las mismas especies una y otra vez, de modo que la riqueza (el componente S del índice de Shannon) apenas crece; la diversidad gamma es baja. En Sierra Nevada las comunidades son muy distintas entre sí y la diversidad gamma es muy alta, aunque en cada lugar haya pocas especies. En Cabo de Gata ocurre lo mismo de forma todavía más extrema. Recorrer Sierra Nevada de la cumbre a la base es ver cómo la diversidad alfa aumenta al mejorar las condiciones y hacerse los suelos más profundos. Pero lo que mide la diversidad gamma es otra cosa: cuán distintas son las comunidades que hay en todo el territorio.
 
-[alfa_gamma]
+![alfa_gamma](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/alfa_gamma.png)
 
 En esta presentación se observa lo anterior por pasos:
 
@@ -576,7 +588,9 @@ Para encontrarlo, imaginemos que recorremos a pie el territorio imaginario, o qu
 
 Al pasar de una cuadrícula a la siguiente puede incorporarse una especie, sin que desaparezca ninguna. En el paso siguiente puede que no cambie nada. En otro perdemos una especie, y en otro ganamos cuatro y perdemos tres. Las especies se van reemplazando.
 
-Es lo que ocurre en la naturaleza. La combinación de un gradiente de condiciones ambientales con la distinta capacidad de las especies para vivir en cada una de esas condiciones genera un gradiente de reemplazo de especies. No hay límites bruscos en los que se salga de la alta montaña y se entre de repente en un bosque. Lo que hay es un patrón de reemplazo: una especie desaparece, otra aparece. Lo muestran bien las gráficas de distribución de especies a lo largo de un gradiente \[Figura: abundancia de varias especies, una línea por especie, a lo largo de un gradiente ambiental\]. En el eje X se sitúa un gradiente ambiental, de temperatura, de precipitación o de cualquier otra variable, y en el eje Y la abundancia de cada especie. Conforme nos desplazamos por el gradiente, algunas especies se hacen cada vez más escasas hasta desaparecer y, en paralelo, otras se hacen cada vez más abundantes.
+Es lo que ocurre en la naturaleza. La combinación de un gradiente de condiciones ambientales con la distinta capacidad de las especies para vivir en cada una de esas condiciones genera un gradiente de reemplazo de especies. No hay límites bruscos en los que se salga de la alta montaña y se entre de repente en un bosque. Lo que hay es un patrón de reemplazo: una especie desaparece, otra aparece. Lo muestran bien las gráficas de distribución de especies a lo largo de un gradiente. En el eje X se sitúa un gradiente ambiental, de temperatura, de precipitación o de cualquier otra variable, y en el eje Y la abundancia de cada especie. Conforme nos desplazamos por el gradiente, algunas especies se hacen cada vez más escasas hasta desaparecer y, en paralelo, otras se hacen cada vez más abundantes. Esto se muestra en la siguiente imagen. Cada línea de la imagen se denomina coenoclina. 
+
+![coenoclina](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/coenoclina.png)
 
 Si contamos las especies que entran y salen en cada salto y las sumamos, el resultado es revelador. En el recorrido por la subregión izquierda hay pocos reemplazos: entra una especie y sale otra, dos cambios en cuatro saltos, es decir, medio cambio por salto. En la subregión derecha entran ocho y salen nueve: diecisiete cambios en cuatro saltos. Sin embargo, las diversidades alfa de ambas subregiones eran parecidas, y su patrón no iba de izquierda a derecha, sino de norte a sur. Además, a la izquierda había cuatro especies y a la derecha ocho, y aun así la diversidad alfa era muy parecida. Ni la diversidad alfa ni la gamma lo explican todo.
 
@@ -612,17 +626,28 @@ En el ejemplo, la diversidad beta es 0,18. Esta fórmula asume que el reemplazo 
 Con los valores de todas las celdas, traducidos a una gama de colores, obtenemos un mapa de diversidad beta. Recordemos que el patrón de diversidad alfa iba de norte a sur. El de diversidad beta es otro: hay más beta en la subregión derecha, donde hay más reemplazos, y menos en la izquierda, y el máximo está donde se unen las dos subregiones. Hay, además, otro detalle: en los bordes no hay diversidad beta. La ventana necesita datos en todas sus celdas, y una celda de una esquina solo tiene tres vecinas, de modo que le faltan cinco. El algoritmo no puede calcularse allí. Con todo, ya tenemos una superficie continua, isótropa, que muestra cómo cambia la diversidad beta en el territorio. Las siguientes imágenes muestran, primero el patrón de diversidad alfa y luego el de diversidad beta en el paisaje imaginario con el que trabajamos.
 
 
-![Beta](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/main/imagenes/infografia_mapa_beta.png)
+
+![patron_alfa](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/patron_alfa.png)
 
 ---
 
-[patron_alfa]
+
+
+![Beta](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/main/imagenes/infografia_mapa_beta.png)
+
+
+
+
+
+
 
 ### 6.2 Relación entre las diversidades alfa, beta y gamma
 
 Recapitulemos con el territorio imaginario. En la subregión izquierda había pocas especies y en la derecha muchas. La diversidad alfa era mayor en el norte que en el sur, lo que nos permite suponer que allí las condiciones ambientales eran más favorables. La diversidad gamma de todo el territorio, por sí sola, nos dijo poco, porque no teníamos otro paisaje con el que compararla. La diversidad gamma tiene sentido cuando hay al menos dos valores que comparar: saber que la diversidad gamma de un paisaje es 3 no permite decir si es mucho o poco. Sí comprobamos que la diversidad gamma de la subregión derecha era mayor que la de la izquierda. Recuerda que comparar las diversidades gamma de distintos espacios protegidos nos ayudó a entender las diferencias entre dichos espacios.
 
 La diversidad beta también es mucho mayor en la subregión derecha. Y tiene sentido: con diversidades alfa parecidas, la gamma es mayor donde hay más reemplazo de especies. Una gamma alta no exige siempre una beta alta, porque también puede deberse a una alfa muy alta, pero en este ejemplo las alfas de las dos subregiones son parecidas y la diferencia la marca la beta. En la subregión derecha la diversidad gamma es alta porque hay muchos reemplazos de especies, es decir, muchos tipos de ecosistemas distintos. Esto permite mirar con otros ojos la comparación entre Sierra Nevada y Sierra Morena. La diversidad gamma de Sierra Nevada es muy alta porque el reemplazo de especies es muy alto, porque su diversidad beta es muy alta. La de Sierra Morena es baja porque apenas hay reemplazo de especies, como en la subregión izquierda del territorio imaginario.
+
+
 
 ## 7. Generalización de lo que hemos observado con la diversidad
 
