@@ -165,7 +165,7 @@ Acordamos con la IA (gemini en este caso) compartir con ella los resultados obte
 
 ### 3.1 Una propuesta para generar un mapa de diversidad usando información de GBIF
 
-#### 3.1.2 El cálculo con tablas: el primer flujo de trabajo como andamio
+#### 3.1.1 El cálculo con tablas: el primer flujo de trabajo como andamio
 
 Para cuantificar la diversidad biológica se pueden utilizar muchos índices. En nuestro caso usaremos el denominado índice de Shannon-Wiever, que es uno de los más robustos y comunmente utilizados. Para su cálculo se necesita la siguiente información:
 
@@ -211,11 +211,11 @@ Para generar un mapa de diversidad necesitamos, por tanto, un conteo de individu
 
 
 
-#### 3.1.3 Flujo de trabajo ejecutable con R
+#### 3.1.2 Flujo de trabajo ejecutable con R
 
 En esta sección integraremos lo aprendido en el andamio anterior para trascenderlo y generar un flujo de trabajo ejecutable por R. Este proceso de pasar de un flujo conceptual a uno ejecutable es muy importante. Cuando terminemos esta sección, el andamio nos resultará prescindible. Pero él es el que nos ha ayudado a llegar hasta aquí.
 
-##### 3.1.3.1 Los datos de presencia de GBIF
+##### 3.1.2.1 Los datos de presencia de GBIF
 
 [GBIF](https://www.gbif.org/) (*Global Biodiversity Information Facility*) es una infraestructura global que reúne datos de presencia procedentes de colecciones biológicas, observaciones ciudadanas, inventarios y otros proyectos. Una parte de esos datos procede de la digitalización de herbarios y colecciones zoológicas. Los herbarios y las colecciones guardan especímenes de distintas especies, y cada uno tiene una ficha. En un pliego de herbario aparecen la especie, el lugar de recolección (fundamentalmente sus coordenadas) y otras características. La iniciativa está financiada por los países que forman parte del consorcio, que han digitalizado sus colecciones. El resultado es una base de datos de unos 3700 millones de filas, espacializada, gratuita y descargable. Ofrece una posibilidad enorme para acceder a información sobre biodiversidad.
 
@@ -235,10 +235,6 @@ En su momento accedí al portal de GBIF y descargué toda la información de pre
 
 
 
-##### 3.1.3.2 Los datos de presencia de GBIF
-
-Además de los datos de presencia, el esquema inicial necesitaba la distribución de las comunidades ecológicas. Usaremos como delimitación de la comunidad una cuadrícula de 250 m de lado. Es una delimitación arbitraria, en el sentido que vimos: responde a un criterio, y se ha comprobado que funciona relativamente bien. Con ese tamaño, la mayoría de las cuadrículas contienen muchos puntos de presencia, y las que no tienen ninguno son minoría. La nube de puntos de Sierra Nevada tiene unos 700 000 registros para un territorio de unos 2000 km², que no llega a 100 km de un extremo a otro. Es un volumen de datos considerable.
-
 Aunque los datos de GBIF no indican la comunidad de cada registro, esa información está implícita. Como cada punto está georreferenciado, si sabemos dónde está cada comunidad podemos saber, mediante una operación espacial sencilla, en qué comunidad cae cada punto. Basta con pedir a un SIG que asigne a cada punto el identificador de la cuadrícula en la que se encuentra. Ocurre lo mismo con una dirección postal: quien da su código postal no necesita indicar el municipio, porque ya está contenido en él.
 
 En el ejercicio de evaluación se pedirá generar el mismo mapa con otra delimitación de la comunidad, menos arbitraria que una malla regular. Un mapa de vegetación o de usos del suelo delimita parcelas que, a ojos de quien fotointerpreta, tienen características similares. Eso es, en el fondo, lo que hicimos al dibujar a mano las comunidades del territorio imaginario. Esas parcelas pueden servir como sustitutas de las comunidades ecológicas. De nuevo, no es exacto (nadie encuentra en el campo un cartel que diga «sale usted de una comunidad y entra en otra»), pero sirve.
@@ -249,7 +245,7 @@ En la siguiente figura puedes ver la distribución de presencias de especies en 
 
 
 
-##### 3.1.3.3 El flujo de trabajo en R
+##### 3.1.2.2 El flujo de trabajo en R
 
 Con los datos de GBIF y la cuadrícula de 250 m tenemos los dos elementos clave. El flujo de trabajo operativo que los combina está representado en el diagrama que ves a continuación (Puedes descargar el flujo de trabajo [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/tags/2026_2027/presentacion/sierra_nevada_shannon_R.drawio.zip). Se abre con [esta](https://www.diagrams.net/) aplicación).
 
@@ -719,7 +715,7 @@ Al principio de este acto docente preguntamos a una IA por la posibilidad de gen
 
 Lo que se muestra a continuación es una lista de posibles puntos de mejora que deberían aplicarse en el conjunto de datos original. Son, de alguna manera, hilos de los que tirar para mejorar los resultados. Insisto en que los hemos ovbiado por que la "curación" de datos no es el objetivo de esta asignatura. Pero eso no le quita importancia a este trabajo.
 
-#### 8.1 Del registro al individuo: presencia no es abundancia
+### 8.1 Del registro al individuo: presencia no es abundancia
 
 El índice de Shannon necesita la abundancia relativa de cada especie en la comunidad. GBIF no la tiene. Lo que tiene son registros: actos de observación o de recolección. Cuando contamos cuántos registros de cada especie hay en una celda y lo tratamos como número de individuos, estamos midiendo otra cosa. Estamos midiendo cuánta atención humana ha recibido cada especie en esa celda.
 
@@ -727,7 +723,7 @@ Esa atención no es proporcional a la abundancia. Una especie llamativa, fácil 
 
 Aplicar la fórmula de Shannon al número de registros es un error metodológico, porque mide la popularidad de una especie entre los observadores. Nosotros lo aceptamos como simplificación. La pregunta ahora es preguntarse qué se puede calcular legítimamente con datos de presencia. ¿hay métricas de diversidad que usen solo presencias?
 
-#### 8.2 La importancia del esfuerzo de muestreo
+### 8.2 La importancia del esfuerzo de muestreo
 
 Es el sesgo más conocido y el más difícil de evitar. Los registros se concentran donde es fácil llegar (carreteras, pistas, senderos, refugios), donde hay instituciones que muestrean (estaciones biológicas, parcelas de seguimiento, espacios protegidos) y donde vive o pasea más gente. Los lugares remotos o sin interés aparente quedan poco muestreados.
 
@@ -739,14 +735,14 @@ De hecho, nuestro mapa patrones podría deberse a este sesgo: trazos lineales de
 
 En este caso podemos preguntarnos si tendría sentido definir un umbral mínimo de registros por celda para poder ser tenidos en cuenta.
 
-#### 8.4 Fuentes heterogéneas
+### 8.3 Fuentes heterogéneas
 GBIF es una federación de miles de conjuntos de datos, cada uno con su propio objetivo, protocolo, grupo taxonómico y época. Al descargarlo todo y calcular un índice, mezclamos un atlas de flora, una red de anillamiento de aves, observaciones de ciencia ciudadana y pliegos de herbario como si fueran el mismo tipo de dato.
 
 En nuestro caso, un solo conjunto de datos (REDIAM-FLORA) aporta el 62 % de los registros. En unas 13.500 de las 18.900 celdas con al menos 10 registros, un único conjunto de datos aporta el 90 % o más. El valor de H de esas celdas refleja sobre todo qué proyecto pasó por allí y qué registraba. La comunidad que existe en la celda queda en segundo plano.
 
 Quizás tendría sentido agrupar los registros por origen en GBIF campos como  `datasetKey` e `institutionCode`. ¿Cómo quedaría el mapa si usamos solo el conjunto de datos dominante?
 
-#### 8.5 Sesgo taxonómico
+### 8.4 Sesgo taxonómico
 Los datos de biodiversidad están muy sesgados hacia unos pocos grupos: plantas vasculares, aves, mariposas, mamíferos. Los hongos, los invertebrados del suelo, los líquenes o los microorganismos apenas aparecen, aunque sean la mayor parte de la diversidad real. En nuestros datos, el 78 % de los registros son plantas y el 16 % son aves.
 
 Cuando calculamos «la diversidad» de una celda con todos los taxones juntos, el resultado depende de qué grupos se han muestreado allí. Una celda con un inventario de flora y otra con una estación de anillamiento no son comparables, aunque obtengan el mismo H. Este sesgo enlaza con la objeción de la escala que veremos en el punto 7: cada grupo percibe el espacio de forma distinta.
@@ -755,7 +751,7 @@ A esto se suman problemas de nomenclatura. El campo `scientificName` incluye el 
 
 En este caso podemos preguntarnos, ¿y si generamos un mapa de diversidad para los grupos taxonómicos mejor representados en el conjunto de datos?
 
-#### 8.6 Georreferenciación
+### 8.5 Georreferenciación
 Cada registro de GBIF tiene unas coordenadas, pero esas coordenadas tienen precisiones muy distintas. Algunas proceden de un GPS. Otras se asignaron después, a partir de una descripción textual del tipo «Granada» o «Sierra Nevada». Otras son el centro de una cuadrícula de atlas de 1 o 10 km. Otras se han desplazado a propósito para proteger especies amenazadas. Cuando proyectamos todo eso sobre una malla de 250 m, muchos puntos caen en una celda que no les corresponde.
 
 En nuestros datos:
@@ -767,7 +763,7 @@ En nuestros datos:
 
 Para abordar esto podríamos filtrar por el campo `coordinateUncertaintyInMeters`, que muestra la calidad de la georreferenciación de cada punto.
 
-#### 8.7 El tiempo
+### 8.6 El tiempo
 Los registros de fecha de GBIF no son precisos. Nuestro conjunto de datos mezcla registros desde antes de 1950 hasta 2020. El 71% de los mismos no tiene año. Calcular un índice de diversidad no teniendo en cuenta el tiempo supone negar la posibilidad de que las comunidades hayan cambiado su diversidad con el tiempo. Para abordar esto podríamos filtrar por una ventana temporal acotada. En nuestro caso eso es difícil porque la mayoría de los puntos no tienen fecha...
 
 
