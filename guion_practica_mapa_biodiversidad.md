@@ -7,7 +7,7 @@
 > + **_Autor_**: Curro Bonet-García (fjbonet@uco.es)
 > + **_Duración_**: 7 horas.
 
-##### ![portada](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/main/imagenes/portada.jpg)
+##### ![portada](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/portada.jpg)
 
 
 
@@ -62,7 +62,7 @@ Usaremos la siguiente presentación para explicar estos conceptos y para generar
 
 <iframe src="https://prezi.com/p/embed/eqpamiFSqaEAshSvUFAg/" id="iframe_container" frameborder="0" webkitallowfullscreen="" mozallowfullscreen="" allowfullscreen="" allow="autoplay; fullscreen" height="415" width="560"></iframe>
 
-Esta presentación se puede descargar [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/heads/main/presentacion/0_introduccion_diversidad.exe.zip) para Windows, [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/heads/main/presentacion/0_introduccion_diversidad.zip) para Mac y [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/heads/main/presentacion/0_introduccion_diversidad.pdf) en formato pdf. 
+Esta presentación se puede descargar [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/tags/2026_2027/presentacion/0_introduccion_diversidad.exe.zip) para Windows, [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/tags/2026_2027/presentacion/0_introduccion_diversidad.zip) para Mac y [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/tags/2026_2027/presentacion/0_introduccion_diversidad.pdf) en formato pdf. 
 
 Una **comunidad ecológica** es el conjunto de poblaciones de distintas especies que coexisten en un espacio y un tiempo determinados e interactúan entre sí. Es una definición sencilla y muy conocida. Pero los conceptos tan sencillos tienen lagunas, porque en ellos cabe casi todo. Además, son tan teóricos que cuesta aterrizarlos en el territorio. Para quien se ha formado en gestión forestal, por ejemplo, la idea de comunidad parece muy alejada de conceptos como la ordenación de montes o el cantón. En realidad están conectados, aunque la relación no sea evidente. Incorporar la componente espacial ayuda a verla.
 
@@ -80,13 +80,13 @@ Esta idea de inventar la naturaleza da título a un libro muy recomendable sobre
 
 En el caso de las comunidades, los descriptores están bastante estandarizados. Hay distintas formas de medirlos, pero son casi siempre los mismos, porque la comunidad es un concepto nuclear de la ecología: casi ningún ecólogo niega que existan. El más evidente es la **riqueza de especies**, el número de especies que hay en la comunidad. Ahora bien, ¿es la riqueza un buen descriptor? Consideremos dos comunidades con cuatro especies cada una. Según la riqueza son iguales, pero a simple vista no lo son, porque la abundancia relativa de cada especie es distinta. Usar solo la riqueza es como distinguir a las personas solo por su altura: separa algunos grupos, pero no permite distinguir individuos. La riqueza es importante, pero le falta algo. La siguiente figura muestra esta idea.
 
-![riqueza_especies](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/riqueza_especies.jpeg)
+![riqueza_especies](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/riqueza_especies.jpeg)
 
 Lo que le falta es la abundancia relativa. La **abundancia relativa** de una especie es el número de individuos de esa especie dividido entre el número total de individuos de todas las especies de la comunidad. El concepto que reúne la riqueza y la abundancia relativa es la **diversidad**: alude a cuántas especies tiene una comunidad o un ecosistema y a la abundancia relativa de cada una de ellas. Es uno de los conceptos más importantes de la ecología y uno de los que tiene una conexión más profunda con el funcionamiento de los sistemas ecológicos.
 
 Tres comunidades con el mismo número de especies pero distintas abundancias relativas lo ilustran bien. Las tres son iguales en riqueza, pero diferentes en diversidad. En la primera la diversidad es muy alta, porque las abundancias relativas son muy parecidas. Hacia la tercera la diversidad baja, porque las abundancias están muy polarizadas. La diversidad se ha definido de forma que es mayor cuanto mayor es el número de especies y cuanto más parecidas son sus abundancias relativas. Ver siguiente figura.
 
-![equitatividad](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/equitatividad.jpeg)
+![equitatividad](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/equitatividad.jpeg)
 
 Supongamos ahora que una plaga afecta a una de las especies, la representada en rojo. ¿Cuál de las tres comunidades la resistiría mejor? La respuesta intuitiva es la más diversa, pero decir que resiste mejor porque es más diversa no explica nada: repite el concepto. La explicación es mecánica. En la comunidad dominada por la especie roja, su desaparición afecta a gran parte de la comunidad. En la comunidad más diversa, además de pesar menos la especie roja, sus individuos están más separados entre sí, así que la probabilidad de que la enfermedad pase de uno a otro es menor. Dejaremos esta idea abierta para ver si tiene rango de ley.
 
@@ -179,7 +179,7 @@ La siguiente presentación muestra de forma muy sencilla en qué consiste este m
 
 <iframe src="https://prezi.com/p/embed/jLHzHdM6BpTgCUa4WaUt/" id="iframe_container" frameborder="0" webkitallowfullscreen="" mozallowfullscreen="" allowfullscreen="" allow="autoplay; fullscreen" height="415" width="738"></iframe>
 
-Esta presentación se puede descargar [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/heads/main/presentacion/1_mapa_diversidad.exe.zip) para Windows, [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/heads/main/presentacion/1_mapa_diversidad.zip) para Mac y [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/heads/main/presentacion/1_mapa_diversidad.pdf) en formato pdf. 
+Esta presentación se puede descargar [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/tags/2026_2027/presentacion/1_mapa_diversidad.exe.zip) para Windows, [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/tags/2026_2027/presentacion/1_mapa_diversidad.zip) para Mac y [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/tags/2026_2027/presentacion/1_mapa_diversidad.pdf) en formato pdf. 
 
 
 
@@ -229,9 +229,9 @@ Los datos de GBIF son distintos de los de la tabla que usamos como andamio. La t
 
 Esto nos lleva a una idea muy importante. Los **datos brutos** se caracterizan porque permiten hacer muchas cosas distintas con ellos. Son como las células madre, totipotentes: a partir de ellas pueden generarse tipos celulares muy diferentes. En cambio, los datos ya procesados son como células diferenciadas, que en el proceso de diferenciación han perdido capacidades: una neurona no puede contraerse como un músculo. El mapa que generaremos solo servirá, y muy bien, para una cosa: ver cómo se distribuye la diversidad. Con los datos brutos se pueden hacer muchas más. Por eso es importante saber qué grado de diferenciación tienen los datos que usamos y, sobre todo, anotar qué transformaciones aplicamos a los datos brutos para convertirlos en datos derivados. Si no, no sabremos qué ha pasado con ellos.
 
-En su momento accedí al portal de GBIF y descargué toda la información de presencia de especies en Sierra Nevada. Esto nos dará una idea bastante aproximada de cómo se distribuye la diversidad en esta zona. En nuestro caso, GBIF aporta una enorme cantidad de registros de presencia de especies en Sierra Nevada. Durante la práctica visitamos el portal de GBIF y simulamos la descarga. Como este proceso puede tardar unas horas, utilizamos datos que fueron descargados anteriormente por el profesor. Dichos datos de presencia de especies tienen el siguiente "aspecto" cuando son visualizados en QGIS. [Aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/heads/main/geoinfo/csv_gbif_sierra_nevada.zip) puedes descargar la capa con los datos de presencia de especies de Sierra Nevada. Como ves más abajo, son unos cuantos miles de puntos...
+En su momento accedí al portal de GBIF y descargué toda la información de presencia de especies en Sierra Nevada. Esto nos dará una idea bastante aproximada de cómo se distribuye la diversidad en esta zona. En nuestro caso, GBIF aporta una enorme cantidad de registros de presencia de especies en Sierra Nevada. Durante la práctica visitamos el portal de GBIF y simulamos la descarga. Como este proceso puede tardar unas horas, utilizamos datos que fueron descargados anteriormente por el profesor. Dichos datos de presencia de especies tienen el siguiente "aspecto" cuando son visualizados en QGIS. [Aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/tags/2026_2027/geoinfo/csv_gbif_sierra_nevada.zip) puedes descargar la capa con los datos de presencia de especies de Sierra Nevada. Como ves más abajo, son unos cuantos miles de puntos...
 
-![puntos](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/puntos.png)
+![puntos](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/puntos.png)
 
 
 
@@ -245,13 +245,13 @@ En el ejercicio de evaluación se pedirá generar el mismo mapa con otra delimit
 
 En la siguiente figura puedes ver la distribución de presencias de especies en unas cuantas comunidades.
 
-![puntos_comunidades](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/grid.png)
+![puntos_comunidades](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/grid.png)
 
 
 
 ##### 3.1.3.3 El flujo de trabajo en R
 
-Con los datos de GBIF y la cuadrícula de 250 m tenemos los dos elementos clave. El flujo de trabajo operativo que los combina está representado en el diagrama que ves a continuación (Puedes descargar el flujo de trabajo [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/heads/main/presentacion/sierra_nevada_shannon_R.drawio.zip). Se abre con [esta](https://www.diagrams.net/) aplicación).
+Con los datos de GBIF y la cuadrícula de 250 m tenemos los dos elementos clave. El flujo de trabajo operativo que los combina está representado en el diagrama que ves a continuación (Puedes descargar el flujo de trabajo [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/tags/2026_2027/presentacion/sierra_nevada_shannon_R.drawio.zip). Se abre con [esta](https://www.diagrams.net/) aplicación).
 
 Conviene compararlo con el esquema inicial. Aquel no era ejecutable, pero nos ayudó a entender lo que queremos hacer; una vez entendido, tendemos a no valorarlo, aunque sin él sería mucho más difícil entender el nuevo. Este sí es operativo: si estuviera perfectamente construido, podría pasarse a R y ejecutarse directamente.
 
@@ -305,7 +305,7 @@ El último paso es sumar los valores de ese producto agrupando por cuadrícula y
 
 Para terminar, se vuelve a R sin SQL. La tabla `T_Shannon` se fusiona con la tabla de atributos de la malla mediante la función `merge`, usando el campo `id_250` en ambas. En la malla actúa como clave primaria y en `T_Shannon`, como clave ajena. Ahora la tabla de atributos de la malla tiene el índice H. Por último, la malla se exporta a un archivo shapefile, «Shannon_250_sierra_nevada», con la función `st_write`. Podría haberse exportado a GeoPackage. El archivo se abre en QGIS y ya tenemos un mapa del índice de Shannon de Sierra Nevada.
 
-A continuación tienes las líneas de código en R. También puedes descargarlo [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/heads/main/geoinfo/shannon_sierra_nevada.R.zip).:
+A continuación tienes las líneas de código en R. También puedes descargarlo [aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/tags/2026_2027/geoinfo/shannon_sierra_nevada.R.zip).:
 
 ```R
 # Este script genera un mapa del índice de Shannon en cuadrículas de 250x250 m a partir de los datos de presencias de especies existentes en GBIF.
@@ -398,7 +398,7 @@ El más evidente es que, a mayor altitud, menor diversidad. Es el patrón que se
 
 
 
-![esquema_hipotesis_1](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/hipotesis1.jpeg)
+![esquema_hipotesis_1](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/hipotesis1.jpeg)
 
 
 
@@ -412,7 +412,7 @@ El más evidente es que, a mayor altitud, menor diversidad. Es el patrón que se
 
 
 
-![Sierra_nevada](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/shannon_Snevada_250.png)
+![Sierra_nevada](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/shannon_Snevada_250.png)
 
 La imagen inferior muestra la misma información pero con un "filtro de paso bajo"
 
@@ -430,7 +430,7 @@ El mapa suavizado permite matizar el patrón altitudinal. Es cierto que la diver
 
 
 
-![Sierra_nevada_lowpass](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/shannon_Snevada_250_lowpass.png)
+![Sierra_nevada_lowpass](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/shannon_Snevada_250_lowpass.png)
 
 
 
@@ -440,7 +440,7 @@ El proceso seguido muestra la potencia del razonamiento construido. Hemos partid
 
 
 
-![hipotesis2](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/hipotesis2.jpeg)
+![hipotesis2](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/hipotesis2.jpeg)
 
 
 
@@ -450,7 +450,7 @@ Antes de transferir el patrón conviene formular bien la ley que lo explica. La 
 
 Pensemos en el Atlas, en Marruecos. Es una montaña de altitud parecida a Sierra Nevada, algo más alta, también orientada de este a oeste, pero situada unos 500 km más al sur. ¿Cómo sería en ella la curva de la diversidad frente a la altitud? Tendría la misma forma, pero desplazada hacia altitudes mayores. A una misma altitud hay menos diversidad en el Atlas que en Sierra Nevada. Allí donde Sierra Nevada alcanza su máximo, en la franja forestal, el Atlas está todavía en un matorral árido o semiárido. Dicho de otra forma, en el Atlas la diversidad máxima aparece a más altitud. Ver siguiente figura.
 
-![otraszonas](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/otraszonas.jpeg)
+![otraszonas](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/otraszonas.jpeg)
 
 Es fácil confundir esta gráfica con el perfil de la montaña. No lo es. En el eje X está la altitud y en el eje Y el índice de Shannon, de modo que la «joroba» de la curva no representa ninguna cumbre. Lo que representa es la franja de altitudes en la que las condiciones son más favorables para la vida.
 
@@ -464,7 +464,7 @@ Lo que hemos aprendido no se refiere solo a la diversidad. Hemos tomado una vari
 
 Ahora proyectaremos el patrón en el dominio del tiempo. Supongamos, como ejercicio, que el clima de Sierra Nevada se vuelve rápidamente más cálido y más seco como consecuencia de la actividad humana. ¿Cómo cambiaría la curva? Se desplazaría hacia altitudes mayores y su máximo bajaría. Se parecería, en definitiva, a la del Atlas. Desplazarse hacia el sur es, con respecto a la diversidad y a muchas otras variables, como quedarse quieto mientras el clima se hace más cálido y seco. Ver siguiente figura
 
-![cambio_clima](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/cambio_clima.png)
+![cambio_clima](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/cambio_clima.png)
 
 A este razonamiento hay que añadir una componente más: la velocidad del cambio. Supongamos que dentro de doscientos años, por el cambio en el clima, en Sierra Nevada «quepa» menos diversidad que ahora. La diversidad que haya entonces no dependerá solo de las nuevas condiciones, sino también de lo rápido que se haya llegado a ellas. Si el cambio es muy brusco, la diversidad final será menor que si es gradual, porque el sistema biológico no tiene tiempo de adaptarse. Es la misma idea que vimos en el apartado 2 al hablar de la estabilidad: cuando las condiciones ambientales cambian rápidamente, la diversidad baja. Expresado con más abstracción, una variable describe una característica del ecosistema que depende de unas condiciones ambientales; si esas condiciones cambian, el sistema acabará en un estado determinado, pero la velocidad a la que cambian también cuenta.
 
@@ -472,13 +472,13 @@ A este razonamiento hay que añadir una componente más: la velocidad del cambio
 
 Cambiemos ahora de escala espacial y pasemos de una montaña a una región. Andalucía tiene unos 9 millones de hectáreas, una extensión parecida a la de Portugal o Austria. Su geografía se organiza en torno a un valle central, el del río Guadalquivir, ocupado en buena medida por cultivos, sobre todo olivar y algodón, con una diversidad biológica baja. El valle está flanqueado por dos cordilleras. Al norte, Sierra Morena, una cordillera muy antigua del plegamiento hercínico, formada sobre todo por rocas metamórficas muy erosionadas que dan un relieve de lomas que casi nunca supera los 1000 m. Al sur, las cordilleras Béticas, mucho más recientes, del plegamiento alpino, que comparten origen con los Pirineos, los Alpes y el Atlas. Sierra Nevada forma parte de ellas; es pequeña en extensión, pero es la montaña más alta de la península ibérica.
 
-![Shannon_250_andalucia](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/shannon_andalucia_250.png)
+![Shannon_250_andalucia](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/shannon_andalucia_250.png)
 
 En este mapa se aprecia con claridad un patrón que en el de Sierra Nevada solo se insinuaba: la diversidad disminuye hacia el este. El sureste árido de Andalucía tiene una diversidad muy baja. La razón es la misma que en la montaña: las condiciones ambientales son mucho más secas. Y lo son porque llueve muy poco. Los sistemas borrascosos que traen la lluvia a la península ibérica proceden del Atlántico, del oeste. Entran por el valle del Guadalquivir, que actúa como un corredor, y descargan al chocar con las montañas que lo flanquean. Las primeras que encuentran son las sierras de Grazalema y de los Alcornocales, entre los lugares donde más llueve de España. Conforme las borrascas avanzan hacia el este, llueve menos. Además, Sierra Nevada, una mole de más de 3000 m, hace de barrera, de modo que al este de ella la precipitación es muy baja. Hay otros factores, como la geología de la zona, con paisajes de *badlands* formados sobre sedimentos marinos levantados. Pero la causa principal es la escasez de lluvia: si lloviera mucho, esos *badlands* estarían cubiertos de bosque. En la siguiente imagen se muestra mejor esta idea
 
 
 
-![shannon_sureste_250_label](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/shannon_sureste_250_label.png)
+![shannon_sureste_250_label](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/shannon_sureste_250_label.png)
 
 
 
@@ -488,9 +488,9 @@ Conviene precisar qué diversidad estamos viendo. Es la diversidad a escala de c
 
 ### 4.5 Identificación de patrones espaciales de diversidad a escala global
 
-El mismo razonamiento puede aplicarse a una escala mucho mayor. Con los datos de GBIF y el mismo script de R se calculó el promedio de la diversidad local en varias zonas del oeste del continente americano: Alaska, la Columbia Británica, el Parque Nacional de Mendocino en California, Baja California, Belice, Costa Rica y Medellín. Se observa cómo cambia la diversidad a lo largo de un gradiente latitudinal: es baja en las zonas frías e inhóspitas y alta en las tropicales. [Aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/heads/main/geoinfo/zonas_gradiente_latitudinal.zip) puedes descargar un shapefile con los datos mostrados a continuación.
+El mismo razonamiento puede aplicarse a una escala mucho mayor. Con los datos de GBIF y el mismo script de R se calculó el promedio de la diversidad local en varias zonas del oeste del continente americano: Alaska, la Columbia Británica, el Parque Nacional de Mendocino en California, Baja California, Belice, Costa Rica y Medellín. Se observa cómo cambia la diversidad a lo largo de un gradiente latitudinal: es baja en las zonas frías e inhóspitas y alta en las tropicales. [Aquí](https://github.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/raw/refs/tags/2026_2027/geoinfo/zonas_gradiente_latitudinal.zip) puedes descargar un shapefile con los datos mostrados a continuación.
 
-![gradiente_lat](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/gradiente_latitud.png)
+![gradiente_lat](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/gradiente_latitud.png)
 
 Este patrón nos parece obvio, y es lo mismo que ocurre en la montaña. Pero no fue obvio para la humanidad hasta hace dos o tres siglos, cuando naturalistas como Alexander von Humboldt se dedicaron a observar estas cosas. Humboldt fue uno de los primeros en poner de manifiesto que subir por una montaña, en cuanto a la diversidad de ambientes que se encuentran, se parece a desplazarse desde el ecuador hacia el norte. La analogía es parcial. Se cumple sobre todo en la temperatura y en la sucesión de pisos de vegetación, pero la estacionalidad, la duración del día, la superficie disponible y la historia evolutiva no son las mismas en una montaña que a lo largo de un gradiente latitudinal. Nuestros datos, con todas sus limitaciones, permiten constatar este patrón espacial.
 
@@ -506,7 +506,7 @@ Hasta aquí hemos calculado siempre la diversidad a la misma escala, la de la cu
 
 Partamos de un territorio imaginario dividido en 50 cuadrículas.
 
-![Celdas](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/main/imagenes/infografia_shannon_celdas.png)
+![Celdas](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/infografia_shannon_celdas.png)
 
 En cada cuadrícula contamos los individuos de cada especie. Hay 12 especies en total y, para simplificar, 16 individuos en cada cuadrícula; en la naturaleza nunca hay el mismo número de individuos en todas las comunidades. Esta infografía, y las que siguen en este capítulo, se elaboró en dos o tres horas de trabajo con una IA generativa, que también calculó los índices con la misma expresión de Shannon que usamos nosotros. Es un buen ejemplo de cómo la IA puede ayudar a construir material que hace comprensibles conceptos relativamente complejos, también para quien lo elabora.
 
@@ -523,18 +523,18 @@ Esta idea lleva mucho tiempo escrita en los libros de ecología, pero no es fác
 El misterio toma forma con datos reales. Con el mismo script del apartado 3 se calculó el índice de Shannon tomando como comunidad el límite de cada espacio protegido de Andalucía, en lugar de la cuadrícula de 250 m. Como casi cualquier territorio, Andalucía tiene una red de espacios protegidos, unos grandes y otros pequeños; aquí nos fijamos en los grandes. El resultado puede compararse con el mapa de la diversidad local. A continuación se muestra primero el mapa de diversidad local a 250m y debajo el mismo cálculo aplicado a la red de espacios protegidos.
 
 
-![Shannon_250_andalucia](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/shannon_andalucia_250.png)
+![Shannon_250_andalucia](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/shannon_andalucia_250.png)
 
 ---
 
-![Shannon_natura](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/shannon_natura.png)
+![Shannon_natura](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/shannon_natura.png)
 
 
 Al alternar los dos mapas aparece algo extraño. En el levante, en el Parque Natural de Cabo de Gata (Almería), la diversidad local es muy baja, pero la diversidad del espacio protegido en su conjunto es bastante alta. En Sierra Morena ocurre lo contrario. El Parque Natural de la Sierra de Hornachuelos, al norte de la provincia de Córdoba, tiene una diversidad local muy alta y una diversidad muy baja a escala de espacio protegido. Y no es un caso aislado: la misma situación se repite en los demás parques naturales de Sierra Morena. Otros espacios, como Grazalema y los Alcornocales, tienen una diversidad alta a las dos escalas, y en Sierra Nevada la diversidad del conjunto es también bastante alta.
 
 Al poner los números en una tabla, el contraste es claro (ver siguiente figura). Cabo de Gata tiene uno de los promedios de diversidad local más bajos y una de las diversidades de paisaje más altas. La Sierra de Hornachuelos tiene uno de los promedios de diversidad local más altos y una de las diversidades de paisaje más bajas de la región. Cuando un patrón así es consistente, tiene que haber algo detrás. En el fondo es un metapatrón: estamos aplicando lo que sabemos de la diversidad local a una medida de la misma variable a escala regional, de la que todavía no sabemos nada, ni siquiera si tiene nombre.
 
-![tabla_diversidades](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/tabla_diversidades.jpg)
+![tabla_diversidades](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/tabla_diversidades.jpg)
 
 
 
@@ -561,7 +561,7 @@ En Sierra Morena el estrés ambiental es parecido en todo el territorio: básica
 
 Veamos qué ocurre al calcular cada diversidad. En Sierra Morena hay muchas comunidades con una diversidad alfa alta y muy parecidas entre sí, de modo que la diversidad alfa promedio es alta. En Sierra Nevada hay miles de hectáreas de cumbres con una diversidad alfa bajísima, junto a bastantes comunidades con una diversidad alfa aceptable, y el promedio resulta más bajo que en Sierra Morena. Al calcular la diversidad a escala de región, en Sierra Morena se suman las mismas especies una y otra vez, de modo que la riqueza (el componente S del índice de Shannon) apenas crece; la diversidad gamma es baja. En Sierra Nevada las comunidades son muy distintas entre sí y la diversidad gamma es muy alta, aunque en cada lugar haya pocas especies. En Cabo de Gata ocurre lo mismo de forma todavía más extrema. Recorrer Sierra Nevada de la cumbre a la base es ver cómo la diversidad alfa aumenta al mejorar las condiciones y hacerse los suelos más profundos. Pero lo que mide la diversidad gamma es otra cosa: cuán distintas son las comunidades que hay en todo el territorio.
 
-![alfa_gamma](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/alfa_gamma.png)
+![alfa_gamma](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/alfa_gamma.png)
 
 En esta presentación se observa lo anterior por pasos:
 
@@ -582,7 +582,7 @@ Con las diversidades alfa y gamma parecía resuelto el misterio. Pero una observ
 
 Para encontrarlo, imaginemos que recorremos a pie el territorio imaginario, o que bajamos de las cumbres de Sierra Nevada hacia su base. Al caminar no vemos la diversidad gamma. Como mucho, podemos intuir la diversidad alfa del paisaje que atravesamos. Lo que ocurre en términos de especies es que, conforme avanzamos, estas van cambiando.
 
-![Recorrido](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/main/imagenes/infografia_recorrido_reemplazo.png)
+![Recorrido](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/infografia_recorrido_reemplazo.png)
 
 
 
@@ -590,7 +590,7 @@ Al pasar de una cuadrícula a la siguiente puede incorporarse una especie, sin q
 
 Es lo que ocurre en la naturaleza. La combinación de un gradiente de condiciones ambientales con la distinta capacidad de las especies para vivir en cada una de esas condiciones genera un gradiente de reemplazo de especies. No hay límites bruscos en los que se salga de la alta montaña y se entre de repente en un bosque. Lo que hay es un patrón de reemplazo: una especie desaparece, otra aparece. Lo muestran bien las gráficas de distribución de especies a lo largo de un gradiente. En el eje X se sitúa un gradiente ambiental, de temperatura, de precipitación o de cualquier otra variable, y en el eje Y la abundancia de cada especie. Conforme nos desplazamos por el gradiente, algunas especies se hacen cada vez más escasas hasta desaparecer y, en paralelo, otras se hacen cada vez más abundantes. Esto se muestra en la siguiente imagen. Cada línea de la imagen se denomina coenoclina. 
 
-![coenoclina](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/coenoclina.png)
+![coenoclina](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/coenoclina.png)
 
 Si contamos las especies que entran y salen en cada salto y las sumamos, el resultado es revelador. En el recorrido por la subregión izquierda hay pocos reemplazos: entra una especie y sale otra, dos cambios en cuatro saltos, es decir, medio cambio por salto. En la subregión derecha entran ocho y salen nueve: diecisiete cambios en cuatro saltos. Sin embargo, las diversidades alfa de ambas subregiones eran parecidas, y su patrón no iba de izquierda a derecha, sino de norte a sur. Además, a la izquierda había cuatro especies y a la derecha ocho, y aun así la diversidad alfa era muy parecida. Ni la diversidad alfa ni la gamma lo explican todo.
 
@@ -616,7 +616,7 @@ beta = gamma de la ventana − promedio de alfa de sus celdas
 
 En el ejemplo, la diversidad beta es 0,18. Esta fórmula asume que el reemplazo de especies entre comunidades puede expresarse como la diferencia entre la diversidad a escala de paisaje y el promedio de la diversidad de las comunidades que lo forman. Es una de varias fórmulas posibles: aquí los ecólogos no se ponen de acuerdo. La que usamos es la partición aditiva, y para que funcione bien el promedio de las alfas debe ponderarse por el número de individuos de cada comunidad. Con el índice de Shannon, muchos autores prefieren una partición multiplicativa: se transforma cada valor en un número efectivo de especies (la exponencial del índice) y la beta se calcula como el cociente entre gamma y alfa. Así la beta no depende del valor de la alfa y puede leerse como el número de comunidades completamente distintas que habría en el paisaje. Lo importante no es la fórmula, sino entender el concepto que da sentido a la diversidad beta. Después la ventana se desplaza una celda y se repite el cálculo, y así con todo el territorio. En la siguiente imagen se puede ver esta aproximación.
 
- ![Ventana](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/main/imagenes/infografia_ventana_3x3.png).
+ ![Ventana](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/infografia_ventana_3x3.png).
 
 
 > **Pregunta del aula.** ¿Qué significa que la diversidad beta salga negativa con esta fórmula?
@@ -627,13 +627,13 @@ Con los valores de todas las celdas, traducidos a una gama de colores, obtenemos
 
 
 
-![patron_alfa](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/heads/main/imagenes/patron_alfa.png)
+![patron_alfa](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/patron_alfa.png)
 
 ---
 
 
 
-![Beta](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/main/imagenes/infografia_mapa_beta.png)
+![Beta](https://raw.githubusercontent.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/refs/tags/2026_2027/imagenes/infografia_mapa_beta.png)
 
 
 
@@ -651,9 +651,9 @@ La siguiente presentación dinámica muestra el hilo argumental que seguimos par
 
 
 
-<iframe src="https://aprendiendo-cosas.github.io/P_shannon_SIG_II_Geoforest/presentacion/infografia_animada.html" style="width:100%; aspect-ratio:16/9; border:0;" allowfullscreen></iframe>
+<iframe src="https://raw.githack.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/2026_2027/presentacion/infografia_animada.html" style="width:100%; aspect-ratio:16/9; border:0;" allowfullscreen></iframe>
 
-[Abrir la infografía a pantalla completa](https://aprendiendo-cosas.github.io/P_shannon_SIG_II_Geoforest/presentacion/infografia_animada.html)
+[Abrir la infografía a pantalla completa](https://raw.githack.com/aprendiendo-cosas/P_shannon_SIG_II_Geoforest/2026_2027/presentacion/infografia_animada.html)
 
 
 
